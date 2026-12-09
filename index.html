@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bacaanku — Daftar Bacaan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <h1 class="logo">📚 Bacaanku</h1>
+      <p class="header__sub">Kelola daftar bacaanmu</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Form tambah buku -->
+    <section class="card">
+      <h2 class="card__title">Tambah Buku</h2>
+      <form id="bookForm" class="form">
+        <div class="form__group">
+          <label for="title">Judul Buku</label>
+          <input type="text" id="title" name="title" placeholder="Contoh: Three Ways to Survive in a Ruined World" required />
+        </div>
+        <div class="form__group">
+          <label for="author">Penulis</label>
+          <input type="text" id="author" name="author" placeholder="Contoh: tls123" required />
+        </div>
+        <button type="submit" class="btn">+ Tambah</button>
+      </form>
+    </section>
+
+    <!-- Statistik -->
+    <section class="stats">
+      <div class="stat">
+        <span class="stat__num" id="statTotal">0</span>
+        <span class="stat__label">Total Buku</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" id="statRead">0</span>
+        <span class="stat__label">Sudah Dibaca</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num" id="statUnread">0</span>
+        <span class="stat__label">Belum Dibaca</span>
+      </div>
+    </section>
+
+    <!-- Filter -->
+    <section class="filter">
+      <button class="filter__btn active" data-filter="all">Semua</button>
+      <button class="filter__btn" data-filter="unread">Belum Dibaca</button>
+      <button class="filter__btn" data-filter="read">Sudah Dibaca</button>
+    </section>
+
+    <!-- Daftar buku -->
+    <section id="bookList" class="book-list">
+      <!-- Diisi oleh JS -->
+    </section>
+
+    <p id="emptyState" class="empty" hidden>
+      Belum ada buku. Tambahkan! 🤩
+    </p>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Bacaanku · List Bacaan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
